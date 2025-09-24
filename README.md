@@ -4,7 +4,7 @@ This project want to reproduce an **end-to-end pipeline** on GCP to answer the f
 
 > **Do weather conditions affect taxi trip duration?**
 
-👉 [View the Looker Studio Dashboard](https://lookerstudio.google.com/s/vFsFpj5EHWE)
+👉 [View the Looker Studio Dashboard](https://lookerstudio.google.com/reporting/b008f825-c093-4796-b2cb-f8edcfd0d5d9)
 
 ## Mini Data Pipeline (Terraform + GCS + BigQuery + dbt)
 
@@ -101,4 +101,4 @@ dbt build
 ```
 
 5. Open the Looker Studio Dashboard
-[View the Looker Studio Dashboard](https://lookerstudio.google.com/s/vFsFpj5EHWE)
+[View the Looker Studio Dashboard](https://lookerstudio.google.com/reporting/b008f825-c093-4796-b2cb-f8edcfd0d5d9)
